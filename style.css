@@ -1,0 +1,66 @@
+
+#ashhar{
+    background-image: url("./images/mx-master-4-reveal-mobile.jpg");
+    background-size: cover;
+    /* background-repeat: no-repeat;  */
+     background-color: aliceblue;
+    width: 100%;
+    height: 400px;
+    
+     
+}
+
+#ash{
+    background-color: aqua;
+    border: none;
+    border-radius: 50px;
+    height: 40px;
+    font-size: smaller;
+    font-weight: bold;
+    width: 160px;
+    position: absolute;
+    top: 310px;
+}
+
+#ash1{
+    position: absolute;
+    top: 360px;
+    height: 40px;
+    width: 110px;
+    font-size: smaller;
+    font-weight: bold;
+}
+
+#xyz{
+    background-image: url("./images/logitech-new-year-mx-keys-mini-mx-brio-mx-anywhere-3s-mobile.jpg");
+     background-size: contain;
+    background-repeat: no-repeat; 
+     /* background-color: aliceblue; */
+    width: 100%;
+    height: 400px;
+}
+
+#p{
+    font-size: smaller;
+    font-weight: 600;
+}
+
+#hy{
+    background-color: aqua;
+    border: none;
+    border-radius: 50px;
+    height: 35px;
+    font-size: smaller;
+    font-weight: bold;
+    width: 100px;
+}
+
+#middle{
+    background-color: #036961;
+    height: 500px;
+}
+
+@media screen (max: 600px;) {
+    
+    
+}
